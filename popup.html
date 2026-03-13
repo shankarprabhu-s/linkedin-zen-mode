@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <title>LinkedIn Zen Mode</title>
+</head>
+<body>
+  <div class="popup">
+
+    <div class="particle" style="width:4px;height:4px;background:rgba(147,197,253,0.4);bottom:10%;left:15%;animation-duration:9s;"></div>
+    <div class="particle" style="width:3px;height:3px;background:rgba(200,180,255,0.3);bottom:15%;left:70%;animation-duration:13s;animation-delay:2s;"></div>
+    <div class="particle" style="width:5px;height:5px;background:rgba(147,197,253,0.25);bottom:5%;left:40%;animation-duration:11s;animation-delay:4s;"></div>
+    <div class="particle" style="width:3px;height:3px;background:rgba(255,255,255,0.2);bottom:20%;left:55%;animation-duration:15s;animation-delay:1s;"></div>
+
+    <div class="header">
+      <div class="logo">
+        <img src="./icon.png" alt="icon logo" width="100" height="48">
+        </svg>
+      </div>
+      <div>
+        <div class="title">LinkedIn Zen Mode</div>
+        <div class="subtitle">Clean your feed</div>
+      </div>
+    </div>
+
+    <div class="section-label">Hide from feed</div>
+
+    <div class="toggle-row">
+      <div class="toggle-info">
+        <div class="toggle-dot"></div>
+        <span class="toggle-label">Description</span>
+      </div>
+      <label class="switch"><input type="checkbox" id="hideDescription"><span class="slider"></span></label>
+    </div>
+
+    <div class="toggle-row">
+      <div class="toggle-info">
+        <div class="toggle-dot"></div>
+        <span class="toggle-label">Images</span>
+      </div>
+      <label class="switch"><input type="checkbox" id="hideImages"><span class="slider"></span></label>
+    </div>
+
+    <div class="toggle-row">
+      <div class="toggle-info">
+        <div class="toggle-dot"></div>
+        <span class="toggle-label">Videos</span>
+      </div>
+      <label class="switch"><input type="checkbox" id="hideVideos"><span class="slider"></span></label>
+    </div>
+
+    <div class="toggle-row">
+      <div class="toggle-info">
+        <div class="toggle-dot"></div>
+        <span class="toggle-label">Promoted posts</span>
+      </div>
+      <label class="switch"><input type="checkbox" id="hidePromoted"><span class="slider"></span></label>
+    </div>
+
+    <div class="toggle-row">
+      <div class="toggle-info">
+        <div class="toggle-dot"></div>
+        <span class="toggle-label">Suggested posts</span>
+      </div>
+      <label class="switch"><input type="checkbox" id="hideSuggested"><span class="slider"></span></label>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section-label">Filter by keywords</div>
+
+    <div class="input-wrap">
+      <input type="text" id="filter-words" class="filter-input" placeholder="">
+    </div>
+
+    <button class="apply-btn" id="apply">Apply filters</button>
+
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
